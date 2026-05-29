@@ -1,0 +1,165 @@
+body {
+  /* Fondo oscuro profundo y color de texto base con alto contraste */
+  background-color: #0a0b10;
+  color: #e2e8f0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  max-width: 740px;
+  width: 100%;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  /* Color Cian Neón llamativo con un ligero efecto de brillo técnico */
+  color: #00f2fe;
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  text-shadow: 0 0 15px rgba(0, 242, 254, 0.3);
+}
+
+.subtitle {
+  /* Verde Neón para resaltar tu especialidad en ciberseguridad/DevSecOps */
+  color: #39ff14;
+  font-size: 1.15rem;
+  font-style: italic;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.profile-img {
+  border-radius: 50%;
+  /* Borde brillante que combina con el título */
+  border: 3px solid #00f2fe;
+  box-shadow: 0 0 20px rgba(0, 242, 254, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05); /* Efecto interactivo al pasar el mouse */
+}
+
+hr {
+  border: 0;
+  height: 2px;
+  /* Degradado moderno que va desde el cian hasta el fucsia neón */
+  background: linear-gradient(to right, rgba(0, 242, 254, 0), #00f2fe, #ff007f, rgba(255, 0, 127, 0));
+  margin: 35px 0;
+}
+
+h2 {
+  /* Títulos de sección en Fucsia/Magenta Neón */
+  color: #ff007f;
+  border-bottom: 2px solid #1f1a3a;
+  padding-bottom: 8px;
+  font-size: 1.6rem;
+  text-shadow: 0 0 10px rgba(255, 0, 127, 0.2);
+}
+
+h3 {
+  /* Nombres de cargos en Amarillo/Naranja Eléctrico */
+  color: #ffb703;
+  margin-bottom: 5px;
+  font-size: 1.25rem;
+}
+
+p, li {
+  /* Gris claro plateado muy limpio para las descripciones */
+  color: #cbd5e1;
+}
+
+a {
+  /* Enlaces en cian neón para que sean ultra visibles */
+  color: #00f2fe;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #39ff14; /* Cambia a verde neón cuando pasas el mouse */
+  text-decoration: underline;
+}
+
+/* Sección de Contacto e Info */
+.info-list {
+  list-style: none;
+  padding: 0;
+}
+
+.info-list li {
+  margin-bottom: 12px;
+}
+
+/* Tarjetas de métricas estilo Dashboard Premium */
+.stat-card {
+  background-color: #12131a;
+  border: 1px solid #222533;
+  border-radius: 12px;
+  padding: 15px;
+  width: 48%;
+  box-sizing: border-box;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Badges de tecnologías estilizadas como consolas de programación */
+.badge {
+  background-color: #171923;
+  border: 1px solid #ff007f; /* Borde fucsia para hacerlas resaltar */
+  padding: 6px 14px;
+  border-radius: 6px; /* Bordes ligeramente menos redondeados para un look más "tech" */
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #f8fafc;
+  box-shadow: 0 2px 8px rgba(255, 0, 127, 0.15);
+}
+
+/* Tabla de Idiomas moderna */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #12131a;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+th, td {
+  border: 1px solid #222533;
+  padding: 14px;
+  text-align: left;
+}
+
+th {
+  background-color: #1c1d29;
+  color: #00f2fe; /* Encabezados de tabla a juego con los títulos principales */
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #64748b;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
